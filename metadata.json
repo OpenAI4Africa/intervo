@@ -1,0 +1,8 @@
+{
+  "name": "Intervo",
+  "description": "A beautiful, intelligent AI interview coach that guides you through practice sessions with real-time feedback.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
